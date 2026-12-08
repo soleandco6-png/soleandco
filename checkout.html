@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><title>Checkout | SOLÈ & CO.</title></head>
+<body data-page="checkout"><div id="top"></div><div class="pgh"><h1>Checkout</h1></div>
+<main class="co"><div><p>Fill in your details. Your order opens in WhatsApp, ready to send to us.</p>
+<form id="f" onsubmit="placeOrder(event)"><input id="cn" placeholder="Full name" required><input id="cp" type="tel" placeholder="Phone number" required><input id="cc2" placeholder="City" required><textarea id="ca" rows="4" placeholder="Full address" required></textarea></form>
+<p id="done">Thank you! Please press Send in WhatsApp to confirm your order.</p></div>
+<div class="os"><h2>Your order</h2><div id="sum-items"></div><div class="tl"><span>Total</span><span id="sum-total">Rs. 0</span></div><small id="ship"></small><button class="btn" type="submit" form="f">Place order on WhatsApp</button></div></main>
+<div id="bottom"></div><script src="script.js"></script></body></html>
